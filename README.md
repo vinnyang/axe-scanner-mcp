@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/vinnyang-axe-scanner-mcp-badge.png)](https://mseep.ai/app/vinnyang-axe-scanner-mcp)
+
 # Axe Scanner MCP Server [![smithery badge](https://smithery.ai/badge/@vinnyang/axe-scanner-mcp)](https://smithery.ai/server/@vinnyang/axe-scanner-mcp)
 
 A standalone Model Context Protocol server that runs axe accessibility scans for a supplied URL using Playwright.
